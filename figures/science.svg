@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-labelledby="title desc">
+  <title id="title">Simulation and surrogate modeling</title>
+  <desc id="desc">Starting with the same inputs, a numerical solver and a learned surrogate generate results that scientists can compare.</desc>
+  <g fill="#173c60" font-family="Arial,sans-serif" font-weight="bold" font-size="26" text-anchor="middle">
+    <text x="300" y="28">Shared inputs</text>
+    <path d="M191 19H147V64M409 19H453V64" stroke="#365f80" stroke-width="3.5" fill="none"/>
+    <path d="M147 78L139 61H155ZM453 78L445 61H461Z" fill="#365f80"/>
+    <!-- A finite-element mesh over an irregular domain. -->
+    <g transform="translate(54 82)" stroke="#2c648a" stroke-width="2" stroke-linejoin="round">
+      <path fill="#e7f0f7" d="M0 62L21 31L48 14L84 3L119 9L154 5L187 23L170 43L155 65L126 78L81 85L40 80Z"/>
+      <path fill="#b2d5e9" d="M0 62L41 48L65 33L84 3L99 28L122 44L126 78L86 56L40 80L41 48Z"/>
+      <path fill="#83b4d2" d="M65 33L99 28L86 56Z"/>
+      <path fill="none" d="M21 31L41 48L48 14L65 33L86 56L81 85M41 48L86 56L99 28L119 9L122 44L154 5L170 43L122 44L155 65M86 56L122 44M99 28L119 9M126 78L155 65"/>
+    </g>
+    <g fill="none" stroke="#6ba4a3" stroke-width="2.5">
+      <path d="M372 101L423 89L372 129L423 118L372 157L423 147L372 101L423 118M372 129L423 147M372 157L423 89"/>
+      <path d="M423 89L479 101L423 118L479 129L423 147L479 157L423 118M423 89L479 129M423 147L479 101L530 111L479 129L530 147L479 157L530 111M479 101L530 147"/>
+    </g>
+    <g fill="#247b79">
+      <circle cx="372" cy="101" r="8"/><circle cx="372" cy="129" r="8"/><circle cx="372" cy="157" r="8"/>
+      <circle cx="423" cy="89" r="8"/><circle cx="423" cy="118" r="8"/><circle cx="423" cy="147" r="8"/>
+      <circle cx="479" cy="101" r="8"/><circle cx="479" cy="129" r="8"/><circle cx="479" cy="157" r="8"/>
+      <circle cx="530" cy="111" r="8"/><circle cx="530" cy="147" r="8"/>
+    </g>
+    <text x="147" y="202">Numerical solver</text>
+    <text x="453" y="202" fill="#106763">AI surrogate</text>
+    <path d="M147 217V258H163M453 217V258H437" stroke="#a65022" stroke-width="3.5" fill="none"/>
+    <path d="M178 258L161 250V266ZM422 258L439 250V266Z" fill="#a65022"/>
+    <text x="300" y="267" fill="#96461d">Compare outputs</text>
+  </g>
+</svg>

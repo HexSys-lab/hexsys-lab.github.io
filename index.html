@@ -1,0 +1,98 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Areas | Heterogeneous Execution Lab (HEX) | William &amp; Mary</title>
+  <meta name="description" content="The Heterogeneous Execution Lab (HEX) at William &amp; Mary studies computer systems for heterogeneous hardware.">
+  <link rel="icon" type="image/png" href="hex.png">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <header class="masthead">
+    <a class="identity" href="./">
+      <img src="hex.png" width="78" alt="">
+      <span>Heterogeneous Execution Lab <span class="acronym">(HEX)</span><small>Computer Science, William &amp; Mary</small></span>
+    </a>
+    <nav aria-label="HEX Lab">
+      <a href="./" aria-current="page">Research</a>
+      <a href="people/">People</a>
+      <a href="publications/">Publications</a>
+      <a href="https://github.com/HexSys-lab" aria-label="HEX open-source software on GitHub">GitHub</a>
+    </nav>
+  </header>
+  <main>
+    
+    <h1>Research Areas</h1>
+    
+    <p class="introduction">At HEX, we study how operating systems, runtimes, and file systems manage resources on heterogeneous computers, from individual GPU servers to supercomputers. Our group is led by <a href="https://jren73.github.io/">Jie Ren</a>.</p>
+
+
+
+  <section class="research-area" id="memory">
+    <div>
+      <h2><a href="research/memory-and-storage/">Memory and Storage Systems</a></h2>
+      <p>We study how operating systems move data across memory tiers, how parallel file systems share metadata, and how to buffer high-rate data streams from scientific instruments.</p>
+    </div>
+    <a class="diagram" data-caption="A page can reside in several tiers of memory and storage. The benefit of moving it closer to a processor depends on how often it will be accessed and the cost of moving it." href="figures/memory.svg" aria-label="Enlarge diagram for Memory and Storage Systems">
+      <img src="figures/memory.svg" alt="Pages move between GPU memory, host memory, CXL memory, and storage." width="600" height="290">
+    </a>
+  </section>
+
+  <section class="research-area" id="ai">
+    <div>
+      <h2><a href="research/systems-for-ai/">ML Systems and AI Infrastructure</a></h2>
+      <p>We design runtimes for distributed training and inference. Our work on large language models and recommendation systems examines how to divide work among GPUs and overlap computation with communication.</p>
+    </div>
+    <a class="diagram" data-caption="Training jobs and inference requests share the same kinds of computing resources. The runtime decides where to execute each part of a model and when to exchange data between GPUs." href="figures/ai.svg" aria-label="Enlarge diagram for ML Systems and AI Infrastructure">
+      <img src="figures/ai.svg" alt="A distributed runtime maps model training and inference onto interconnected GPU servers." width="600" height="290">
+    </a>
+  </section>
+
+  <section class="research-area" id="learning">
+    <div>
+      <h2><a href="research/machine-learning-for-systems/">Machine Learning for Systems</a></h2>
+      <p>We use machine learning to detect system anomalies and guide resource allocation. We measure how the accuracy, latency, and cost of each decision affect application performance.</p>
+    </div>
+    <a class="diagram" data-caption="An allocation changes the performance measurements that guide the next decision. The interval between decisions limits the time available to collect and analyze these measurements." href="figures/learning.svg" aria-label="Enlarge diagram for Machine Learning for Systems">
+      <img src="figures/learning.svg" alt="Performance measurements inform a model whose predictions guide resource allocation. The system then measures the effect of the allocation." width="600" height="290">
+    </a>
+  </section>
+
+  <section class="research-area" id="science">
+    <div>
+      <h2><a href="research/scientific-computing/">Scientific Computing</a></h2>
+      <p>We work with oceanographers and power systems engineers to determine when a learned model can replace a numerical simulation with sufficient accuracy.</p>
+    </div>
+    <a class="diagram" data-caption="Comparing a surrogate with a numerical solver under the same conditions helps identify where the surrogate is accurate enough for a particular scientific application." href="figures/science.svg" aria-label="Enlarge diagram for Scientific Computing">
+      <img src="figures/science.svg" alt="A numerical solver and an AI surrogate receive the same inputs. Their outputs are compared." width="600" height="290">
+    </a>
+  </section>
+
+  <section class="research-area" id="quantum">
+    <div>
+      <h2><a href="research/quantum-computing/">Quantum Computing Systems</a></h2>
+      <p>We characterize the cost of simulating quantum circuits on classical computers. In quantum error correction, we study how code design affects decoding latency, throughput, and communication bandwidth.</p>
+    </div>
+    <a class="diagram" data-caption="A classical computer can simulate a quantum circuit or work alongside a quantum processor. In a feedback loop, the classical controller uses measurements from one execution to set parameters for the next." href="figures/quantum.svg" aria-label="Enlarge diagram for Quantum Computing Systems">
+      <img src="figures/quantum.svg" alt="A quantum circuit with three qubits and a classical feedback path from the measurements to a subsequent operation." width="600" height="290">
+    </a>
+  </section>
+
+
+<dialog aria-label="Research diagram">
+  <button type="button" aria-label="Close diagram">×</button>
+  <figure><figcaption></figcaption></figure>
+</dialog>
+<script src="diagrams.js"></script>
+
+  </main>
+  <footer>
+    <span>Heterogeneous Execution Lab (HEX)</span>
+    <a href="https://jren73.github.io/">Jie Ren’s website</a>
+    <a href="https://www.wm.edu/as/computerscience/">William &amp; Mary</a>
+  </footer>
+</body>
+</html>

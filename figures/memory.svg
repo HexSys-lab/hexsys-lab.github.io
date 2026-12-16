@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-labelledby="title desc">
+  <title id="title">Data placement across memory and storage</title>
+  <desc id="desc">Rows of blocks represent pages. Some move toward the GPU, while others return to a lower tier or to storage.</desc>
+  <defs>
+    <g id="tier">
+      <path d="M0 0L12-9H46L34 0Z" fill="#eef4fa" stroke="#35618a" stroke-width="1.8"/>
+      <rect y="0" width="34" height="31" stroke="#35618a" stroke-width="1.8"/>
+    </g>
+    <g id="four"><use href="#tier"/><use href="#tier" x="34"/><use href="#tier" x="68"/><use href="#tier" x="102"/></g>
+    <g id="two"><use href="#tier"/><use href="#tier" x="34"/></g>
+    <path id="edge" d="M0 0L12-9V22L0 31Z" fill="#88adcc" stroke="#35618a" stroke-width="1.8"/>
+    <path id="up" d="M0 0L-9 16H-2V30H2V16H9Z" fill="#0a7875"/>
+    <path id="down" d="M0 0L-9-16H-2V-30H2V-16H9Z" fill="#ac5624"/>
+  </defs>
+  <g fill="#ccdeed">
+    <g transform="translate(198 28)"><use href="#four"/><use href="#tier" x="136"/><use href="#edge" x="170"/></g>
+    <g transform="translate(198 96)"><use href="#four"/><use href="#two" x="136"/><use href="#tier" x="204"/><use href="#edge" x="238"/></g>
+    <g transform="translate(198 164)"><use href="#four"/><use href="#four" x="136"/><use href="#tier" x="272"/><use href="#edge" x="306"/></g>
+    <g transform="translate(198 232)"><use href="#four"/><use href="#four" x="136"/><use href="#two" x="272"/><use href="#tier" x="340"/><use href="#edge" x="374"/></g>
+  </g>
+  <g fill="#299993">
+    <use href="#tier" x="232" y="28"/><use href="#tier" x="232" y="96"/>
+    <use href="#tier" x="368" y="96"/><use href="#tier" x="368" y="164"/>
+    <use href="#tier" x="300" y="164"/><use href="#tier" x="300" y="232"/>
+  </g>
+  <g fill="#e7a368">
+    <use href="#tier" x="300" y="28"/><use href="#tier" x="300" y="96"/>
+    <use href="#tier" x="436" y="164"/><use href="#tier" x="436" y="232"/>
+  </g>
+  <use href="#up" x="249" y="61"/><use href="#up" x="385" y="129"/><use href="#up" x="317" y="197"/>
+  <use href="#down" x="317" y="91"/><use href="#down" x="453" y="227"/>
+  <g text-anchor="end" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#173c60">
+    <text x="179" y="51">GPU memory</text>
+    <text x="179" y="119">Host DRAM</text>
+    <text x="179" y="187">CXL memory</text>
+    <text x="179" y="255">Storage</text>
+  </g>
+</svg>

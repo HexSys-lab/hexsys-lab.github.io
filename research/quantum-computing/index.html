@@ -1,0 +1,67 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum Computing Systems | Heterogeneous Execution Lab (HEX) | William &amp; Mary</title>
+  <meta name="description" content="We characterize the cost of simulating quantum circuits on classical computers. In quantum error correction, we study how code design affects decoding latency, throughput, and communication bandwidth.">
+  <link rel="icon" type="image/png" href="../../hex.png">
+  <link rel="stylesheet" href="../../lab.css">
+</head>
+<body>
+  <header class="masthead">
+    <a class="identity" href="../../">
+      <img src="../../hex.png" width="78" alt="">
+      <span>Heterogeneous Execution Lab <span class="acronym">(HEX)</span><small>Computer Science, William &amp; Mary</small></span>
+    </a>
+    <nav aria-label="HEX Lab">
+      <a href="../../" aria-current="true">Research</a>
+      <a href="../../people/">People</a>
+      <a href="../../publications/">Publications</a>
+      <a href="https://github.com/HexSys-lab" aria-label="HEX open-source software on GitHub">GitHub</a>
+    </nav>
+  </header>
+  <main class="inner">
+    
+    <a class="back" href="../../#quantum">All research areas</a>
+    
+    <h1>Quantum Computing Systems</h1>
+    
+    <figure class="overview">
+      <img src="../../figures/quantum.svg" alt="A quantum circuit with three qubits and a classical feedback path from the measurements to a subsequent operation.">
+      <figcaption>A classical computer can simulate a quantum circuit or work alongside a quantum processor. In a feedback loop, the classical controller uses measurements from one execution to set parameters for the next.</figcaption>
+    </figure>
+    
+    <h2 id="quantum-circuit-simulation">Quantum circuit simulation</h2>
+
+<p>Two circuits with the same number of qubits can take very different amounts of time to simulate. We measure how much time a simulator spends evolving the quantum state, sampling measurement outcomes, and verifying the results.</p>
+
+<div class="list__item">
+  <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+    
+
+    <p class="archive__item-excerpt" itemprop="description">
+      <a href="https://qce.quantum.ieee.org/2026/qce26-schedule/paper-schedule/"><b>Beyond Qubit Count in Practice: End-to-End Characterization of Quantum Circuit Simulation Costs
+</b></a><br />
+      Haoyuan Tian and <u>Jie Ren</u><br />
+      In <i>IEEE International Conference on Quantum Computing and Engineering (<b>QCE'26</b>), paper 607</i>
+      
+    </p>
+
+  </article>
+</div>
+
+<h2 id="quantum-error-correction">Quantum error correction</h2>
+
+<p>A quantum processor generates a continuous stream of measurements. A decoder has to keep up with this stream and return individual decisions in time for subsequent operations. We study how the choice of error-correcting code affects communication bandwidth, decoding accuracy, latency, and throughput.</p>
+
+  </main>
+  <footer>
+    <span>Heterogeneous Execution Lab (HEX)</span>
+    <a href="https://jren73.github.io/">Jie Ren’s website</a>
+    <a href="https://www.wm.edu/as/computerscience/">William &amp; Mary</a>
+  </footer>
+</body>
+</html>

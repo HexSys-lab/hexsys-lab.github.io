@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-labelledby="title desc">
+  <title id="title">Quantum circuit and classical feedback</title>
+  <desc id="desc">Three qubits pass through a Hadamard gate, controlled operations and rotations. Measurements return to a classical controller for the next circuit execution.</desc>
+  <defs>
+    <g id="target" fill="white" stroke="#147b77" stroke-width="4">
+      <circle r="16"/>
+      <path d="M-16 0H16M0-16V16"/>
+    </g>
+    <g id="measure" stroke="#1b446a" stroke-width="3.3">
+      <rect x="-26" y="-22" width="52" height="44" fill="white"/>
+      <path d="M-16 9A16 16 0 0 1 16 9M-3 10L10-13" fill="none"/>
+      <path d="M10-13L9-5L4-8Z" fill="#1b446a"/>
+    </g>
+    <g id="rotate">
+      <rect width="72" height="44" x="-36" y="-22" fill="#e2f2ef" stroke="#147b77" stroke-width="3"/>
+      <text y="9" fill="#075d5a" font-family="Georgia,serif" font-style="italic">R<tspan dy="5" font-size="19">y</tspan><tspan dy="-5">(θ)</tspan></text>
+    </g>
+  </defs>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#173c60">
+    <text x="300" y="26" font-size="26" font-weight="bold">Quantum circuit</text>
+    <g stroke="#234f70" stroke-width="3">
+      <path d="M66 66H462M66 126H462M66 186H462"/>
+    </g>
+    <g font-family="Georgia,serif" font-size="34">
+      <text x="36" y="76">|0⟩</text><text x="36" y="136">|0⟩</text><text x="36" y="196">|0⟩</text>
+    </g>
+    <rect x="91" y="44" width="48" height="44" fill="#194e7a"/>
+    <text x="115" y="76" font-weight="bold" fill="white">H</text>
+    <path d="M198 66V126M276 126V186" stroke="#147b77" stroke-width="4"/>
+    <g fill="#147b77"><circle cx="198" cy="66" r="8"/><circle cx="276" cy="126" r="8"/></g>
+    <use href="#target" x="198" y="126"/><use href="#target" x="276" y="186"/>
+    <use href="#rotate" x="373" y="66"/><use href="#rotate" x="373" y="126"/><use href="#rotate" x="373" y="186"/>
+    <use href="#measure" x="480" y="66"/><use href="#measure" x="480" y="126"/><use href="#measure" x="480" y="186"/>
+    <g stroke="#aa5726" fill="none" stroke-width="3">
+      <path d="M506 63H564V255H462M506 69H558V249H462M506 123H558M506 129H558M506 183H558M506 189H558"/>
+      <path d="M196 252H114V213" stroke-width="4"/>
+    </g>
+    <path d="M450 252L468 243V261ZM114 197L105 216H123Z" fill="#aa5726"/>
+    <text x="323" y="261" font-size="26" fill="#96461d" font-weight="bold">Classical feedback</text>
+  </g>
+</svg>

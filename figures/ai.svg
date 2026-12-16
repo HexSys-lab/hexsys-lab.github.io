@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-labelledby="title desc">
+  <title id="title">Distributed AI infrastructure</title>
+  <desc id="desc">A runtime maps training and inference to two networked servers, each with four linked GPUs.</desc>
+  <defs>
+    <g id="gpu">
+      <rect width="42" height="38" fill="#226090"/>
+      <path d="M6 8H36M6 19H36M6 30H36" stroke="#dbeaf6" stroke-width="6" stroke-dasharray="8 3"/>
+    </g>
+    <g id="server">
+      <rect x="-117" y="166" width="234" height="77" fill="#f1f6fa" stroke="#325d7c" stroke-width="2.6"/>
+      <path d="M-81 188V179H81V188M-27 188V179M27 188V179M-81 218V231H81V218M-27 218V231M27 218V231" stroke="#147b77" stroke-width="3" fill="none"/>
+      <use href="#gpu" x="-102" y="186"/><use href="#gpu" x="-48" y="186"/>
+      <use href="#gpu" x="6" y="186"/><use href="#gpu" x="60" y="186"/>
+    </g>
+    <g id="arrow"><path d="M0 0V28" stroke="#2c5674" stroke-width="4"/><path d="M-8 20H8L0 35Z" fill="#2c5674"/></g>
+  </defs>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="27" fill="#173c60">
+    <text x="141" y="33">Training</text><text x="459" y="33">Inference</text>
+    <use href="#arrow" x="141" y="42"/><use href="#arrow" x="459" y="42"/>
+    <rect x="24" y="79" width="552" height="52" fill="#dff1ef" stroke="#147b77" stroke-width="2.8"/>
+    <text x="300" y="115" fill="#115c5b">Distributed runtime</text>
+    <use href="#arrow" x="141" y="131"/><use href="#arrow" x="459" y="131"/>
+    <use href="#server" x="141"/><use href="#server" x="459"/>
+    <path d="M268 198H322M278 212H332" stroke="#aa5726" stroke-width="4"/>
+    <path d="M338 198L320 190V206ZM262 212L280 204V220Z" fill="#aa5726"/>
+    <text x="141" y="276" font-size="25">GPU node 1</text><text x="459" y="276" font-size="25">GPU node 2</text>
+  </g>
+</svg>

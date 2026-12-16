@@ -1,0 +1,127 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ML Systems and AI Infrastructure | Heterogeneous Execution Lab (HEX) | William &amp; Mary</title>
+  <meta name="description" content="We design runtimes for distributed training and inference. Our work on large language models and recommendation systems examines how to divide work among GPUs and overlap computation with communication.">
+  <link rel="icon" type="image/png" href="../../hex.png">
+  <link rel="stylesheet" href="../../lab.css">
+</head>
+<body>
+  <header class="masthead">
+    <a class="identity" href="../../">
+      <img src="../../hex.png" width="78" alt="">
+      <span>Heterogeneous Execution Lab <span class="acronym">(HEX)</span><small>Computer Science, William &amp; Mary</small></span>
+    </a>
+    <nav aria-label="HEX Lab">
+      <a href="../../" aria-current="true">Research</a>
+      <a href="../../people/">People</a>
+      <a href="../../publications/">Publications</a>
+      <a href="https://github.com/HexSys-lab" aria-label="HEX open-source software on GitHub">GitHub</a>
+    </nav>
+  </header>
+  <main class="inner">
+    
+    <a class="back" href="../../#ai">All research areas</a>
+    
+    <h1>ML Systems and AI Infrastructure</h1>
+    
+    <figure class="overview">
+      <img src="../../figures/ai.svg" alt="A distributed runtime maps model training and inference onto interconnected GPU servers.">
+      <figcaption>Training jobs and inference requests share the same kinds of computing resources. The runtime decides where to execute each part of a model and when to exchange data between GPUs.</figcaption>
+    </figure>
+    
+    <h2 id="mixture-of-experts-training">Mixture-of-experts training</h2>
+
+<p>In a mixture-of-experts model, the router determines which experts process a token. The order in which they process it is flexible. In collaboration with the Barcelona Supercomputing Center, we exploit this flexibility to reduce peak GPU memory use during training.</p>
+
+<div class="list__item">
+  <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+    
+
+    <p class="archive__item-excerpt" itemprop="description">
+      <a href="https://arxiv.org/abs/2610.07333"><b>Memory-Efficient Expert Routing for Distributed MoE Training
+</b></a><br />
+      Arnab Kanti Tarafder, Jaume Guasch-Martí, Gokcen Kestor, and <u>Jie Ren</u><br />
+      Preprint, <i>arXiv:2610.07333, 2026</i>
+      
+        <span class="paper-link">[<a href="https://arxiv.org/pdf/2610.07333">PDF</a>]</span>
+      
+    </p>
+
+  </article>
+</div>
+
+<h2 id="recommendation-systems">Recommendation systems</h2>
+
+<p>When an embedding table exceeds GPU memory capacity, the choice of which entries to cache and prefetch affects inference time. We worked with Meta to make these decisions on idle CPU cores while the GPU processes a batch of requests.</p>
+
+<div class="list__item">
+  <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+    
+
+    <p class="archive__item-excerpt" itemprop="description">
+      <a href="https://doi.org/10.1109/HPCA61900.2025.00121"><b>Machine Learning-Guided Memory Optimization for DLRM Inference on Tiered Memory
+</b></a><br />
+      <u>Jie Ren</u>, Bin Ma, Shuangyan Yang, Benjamin Francis, Ehsan K. Ardestani, Min Si, and Dong Li<br />
+      In <i>IEEE International Symposium on High-Performance Computer Architecture (<b>HPCA'25</b>)</i>
+      
+        <span class="paper-link">[<a href="https://www.pasalabs.org/papers/2025/HPCA25_DLRM.pdf">PDF</a>]</span>
+      
+    </p>
+
+  </article>
+</div>
+
+<h2 id="large-language-model-inference">Large language model inference</h2>
+
+<p>We study how to distribute inference across machines when the bandwidth available for exchanging intermediate results is limited.</p>
+
+<div class="list__item">
+  <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+    
+
+    <p class="archive__item-excerpt" itemprop="description">
+      <a href="https://arxiv.org/abs/2604.21072"><b>Distributed Generative Inference of LLM at Internet Scales with Multi-Dimensional Communication Optimization
+</b></a><br />
+      Jiu Chen, Shuangyan Yang, Xu Xiong, Hexiao Duan, Xinran Zhang, <u>Jie Ren</u>, and Dong Li<br />
+      Preprint, <i>arXiv:2604.21072, 2026</i>
+      
+        <span class="paper-link">[<a href="https://arxiv.org/pdf/2604.21072">PDF</a>]</span>
+      
+        <span class="paper-link">[<a href="https://github.com/ai-decentralized/BloomBee">Code</a>]</span>
+      
+    </p>
+
+  </article>
+</div>
+
+<div class="list__item">
+  <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+    
+
+    <p class="archive__item-excerpt" itemprop="description">
+      <a href="https://doi.org/10.1109/IPDPSW66978.2025.00134"><b>LM-Offload: Performance Model-Guided Generative Inference of Large Language Models with Parallelism Control
+</b></a><br />
+      Jianbo Wu, <u>Jie Ren</u>, Shuangyan Yang, Konstantinos Parasyris, Giorgis Georgakoudis, Ignacio Laguna, and Dong Li<br />
+      In <i>IEEE International Parallel and Distributed Processing Symposium Workshops (<b>IPDPSW'25</b>)</i>
+      
+        <span class="paper-link">[<a href="https://pasalabs.org/papers/2024/llm_offload_2024.pdf">PDF</a>]</span>
+      
+    </p>
+
+  </article>
+</div>
+
+
+  </main>
+  <footer>
+    <span>Heterogeneous Execution Lab (HEX)</span>
+    <a href="https://jren73.github.io/">Jie Ren’s website</a>
+    <a href="https://www.wm.edu/as/computerscience/">William &amp; Mary</a>
+  </footer>
+</body>
+</html>

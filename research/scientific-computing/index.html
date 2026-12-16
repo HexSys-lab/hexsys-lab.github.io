@@ -1,0 +1,115 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scientific Computing | Heterogeneous Execution Lab (HEX) | William &amp; Mary</title>
+  <meta name="description" content="We work with oceanographers and power systems engineers to determine when a learned model can replace a numerical simulation with sufficient accuracy.">
+  <link rel="icon" type="image/png" href="../../hex.png">
+  <link rel="stylesheet" href="../../lab.css">
+</head>
+<body>
+  <header class="masthead">
+    <a class="identity" href="../../">
+      <img src="../../hex.png" width="78" alt="">
+      <span>Heterogeneous Execution Lab <span class="acronym">(HEX)</span><small>Computer Science, William &amp; Mary</small></span>
+    </a>
+    <nav aria-label="HEX Lab">
+      <a href="../../" aria-current="true">Research</a>
+      <a href="../../people/">People</a>
+      <a href="../../publications/">Publications</a>
+      <a href="https://github.com/HexSys-lab" aria-label="HEX open-source software on GitHub">GitHub</a>
+    </nav>
+  </header>
+  <main class="inner">
+    
+    <a class="back" href="../../#science">All research areas</a>
+    
+    <h1>Scientific Computing</h1>
+    
+    <figure class="overview">
+      <img src="../../figures/science.svg" alt="A numerical solver and an AI surrogate receive the same inputs. Their outputs are compared.">
+      <figcaption>Comparing a surrogate with a numerical solver under the same conditions helps identify where the surrogate is accurate enough for a particular scientific application.</figcaption>
+    </figure>
+    
+    <h2 id="coastal-circulation">Coastal circulation</h2>
+
+<p>With colleagues at the University of Florida, we study how accurately an AI surrogate can predict the propagation of tides through an estuary. We use physical constraints to identify errors in its predictions.</p>
+
+<details>
+  <summary>Compare simulated and predicted tides in Charlotte Harbor</summary>
+  <figure class="half" id="coastal-comparison">
+  <img src="../../figures/roms-east.png" alt="East–west current simulated by ROMS." />
+  <img src="../../figures/surrogate-east.png" alt="East–west current predicted by the AI surrogate." />
+  <figcaption>
+    <label hidden="">Compare
+      <select>
+        <option value="east">East–west current</option>
+        <option value="north">North–south current</option>
+        <option value="level">Water level</option>
+      </select>
+    </label>
+    Charlotte Harbor, Florida, April 1, 2012. ROMS simulation (first) and AI surrogate (second).
+    <a href="https://arxiv.org/pdf/2410.14952#page=8">Xu et al., Fig. 5</a>.
+  </figcaption>
+</figure>
+<script>
+  (function () {
+    var figure = document.getElementById('coastal-comparison');
+    var images = figure.querySelectorAll('img');
+    var variable = figure.querySelector('select');
+    var base = "../../figures/";
+    figure.querySelector('label').hidden = false;
+    variable.addEventListener('change', function () {
+      var field = variable.options[variable.selectedIndex].text;
+      images[0].src = base + 'roms-' + variable.value + '.png';
+      images[1].src = base + 'surrogate-' + variable.value + '.png';
+      images[0].alt = field + ' simulated by ROMS.';
+      images[1].alt = field + ' predicted by the AI surrogate.';
+    });
+  }());
+</script>
+
+</details>
+
+<div class="list__item">
+  <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+    
+
+    <p class="archive__item-excerpt" itemprop="description">
+      <a href="https://doi.org/10.1109/IPDPS64566.2025.00028"><b>Accelerate Coastal Ocean Circulation Model with AI Surrogate
+</b></a><br />
+      Zelin Xu, <u>Jie Ren</u>, Yupu Zhang, Jose Maria Gonzalez Ondina, Maitane Olabarrieta, Tingsong Xiao, Wenchong He, Zibo Liu, Shigang Chen, Kaleb Smith, and Zhe Jiang<br />
+      In <i>IEEE International Parallel and Distributed Processing Symposium (<b>IPDPS'25</b>)</i>
+      
+        <span class="paper-link">[<a href="https://arxiv.org/abs/2410.14952">arXiv</a>]</span>
+      
+        <span class="paper-link">[<a href="https://github.com/spatialdatasciencegroup/CoastalOceanAISurrogate">Code</a>]</span>
+      
+        <span class="paper-link">[<a href="https://github.com/spatialdatasciencegroup/CoastalOceanAISurrogate#data-access">Data</a>]</span>
+      
+        <span class="paper-link">[<a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2402947">NSF award</a>]</span>
+      
+    </p>
+
+  </article>
+</div>
+
+<h2 id="power-grid-simulation">Power grid simulation</h2>
+
+<p>With colleagues at North Carolina State University and Oregon State University, we study when to use a numerical model or an AI surrogate in a power grid simulation and how to schedule the two on CPUs and GPUs. <a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2505119">NSF OAC Core</a></p>
+
+<h2 id="scientific-data-discovery">Scientific data discovery</h2>
+
+<p>We are designing a national metadata service to help scientists find and share datasets across institutions. <a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2609536">NSF IDSS planning grant</a></p>
+
+  </main>
+  <footer>
+    <span>Heterogeneous Execution Lab (HEX)</span>
+    <a href="https://jren73.github.io/">Jie Ren’s website</a>
+    <a href="https://www.wm.edu/as/computerscience/">William &amp; Mary</a>
+  </footer>
+</body>
+</html>
